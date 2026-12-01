@@ -3,118 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechMatter | Professional Web Development</title>
-    <meta name="description" content="TechMatter - Professional web development services by Kurt Goodwin. Modern, high-performance websites and applications.">
+    <title>TechMatter — Web Development with Purpose</title>
+    <meta name="description" content="TechMatter helps businesses build fast, thoughtful websites and web applications. Led by Kurt Goodwin in California.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
     <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">Tech<span>Matter</span></a>
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-                <span></span>
+        <div class="container nav-inner">
+            <a href="#" class="logo">TechMatter</a>
+            <button class="menu-btn" id="menuToggle" aria-label="Menu">
                 <span></span>
                 <span></span>
             </button>
             <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#approach">Approach</a></li>
                 <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Start a project</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header id="home" class="hero">
-        <div class="container hero-content">
-            <h1>Building Modern Digital Experiences</h1>
-            <p class="hero-subtitle">Professional web development focused on performance, design, and results.</p>
-            <div class="hero-buttons">
-                <a href="#services" class="btn btn-primary">Our Services</a>
-                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+    <header class="hero">
+        <div class="container">
+            <p class="eyebrow">Web development studio</p>
+            <h1>Websites that feel
+                <em>considered</em>,
+                not just completed.</h1>
+            <p class="hero-lead">I help businesses turn ideas into clean, fast, and reliable digital products. No templates. No fluff. Just thoughtful work.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-dark">Let’s talk</a>
+                <a href="#services" class="btn btn-ghost">See what I offer</a>
             </div>
         </div>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="section about">
+    <section class="section approach" id="approach">
         <div class="container">
-            <h2 class="section-title">About TechMatter</h2>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>TechMatter is a professional web development practice dedicated to creating clean, fast, and effective websites and web applications.</p>
-                    <p>With a focus on modern technologies, responsive design, and user experience, we help businesses and individuals establish a strong online presence.</p>
-                    <p>Based in California and led by experienced developer Kurt Goodwin.</p>
+            <div class="approach-grid">
+                <div class="approach-left">
+                    <p class="eyebrow">How I work</p>
+                    <h2>Clarity over complexity.</h2>
                 </div>
-                <div class="about-stats">
-                    <div class="stat">
-                        <span class="stat-number">10+</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">100%</span>
-                        <span class="stat-label">Client Focused</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">Modern</span>
-                        <span class="stat-label">Tech Stack</span>
+                <div class="approach-right">
+                    <p>Most websites are built to look busy. I prefer the opposite. Every project starts with understanding what actually needs to exist — then building only that, with care.</p>
+                    <p>I work closely with clients, keep communication clear, and deliver work that is easy to maintain long after launch.</p>
+                    <div class="signature">
+                        <span>— Kurt Goodwin</span>
+                        <small>California</small>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="section services">
+    <section class="section services" id="services">
         <div class="container">
-            <h2 class="section-title">Services</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">🌐</div>
-                    <h3>Website Development</h3>
-                    <p>Custom, responsive websites built with modern HTML, CSS, and JavaScript. Fast, accessible, and SEO-friendly.</p>
+            <div class="section-header">
+                <p class="eyebrow">What I offer</p>
+                <h2>Services</h2>
+            </div>
+
+            <div class="services-list">
+                <article class="service-item">
+                    <div class="service-num">01</div>
+                    <div class="service-content">
+                        <h3>Custom Websites</h3>
+                        <p>From marketing sites to product pages — designed and built to load quickly, work on every device, and reflect your brand accurately.</p>
+                    </div>
+                </article>
+
+                <article class="service-item">
+                    <div class="service-num">02</div>
+                    <div class="service-content">
+                        <h3>Web Applications</h3>
+                        <p>Clean, well-structured applications focused on usability and long-term maintainability. Built with modern, reliable tools.</p>
+                    </div>
+                </article>
+
+                <article class="service-item">
+                    <div class="service-num">03</div>
+                    <div class="service-content">
+                        <h3>Performance & Refinement</h3>
+                        <p>Already have a site that feels slow or outdated? I can audit, improve speed, clean up the code, and make it feel current again.</p>
+                    </div>
+                </article>
+
+                <article class="service-item">
+                    <div class="service-num">04</div>
+                    <div class="service-content">
+                        <h3>Ongoing Partnership</h3>
+                        <p>Some projects need continuous attention. I offer ongoing support for updates, new features, and quiet reliability.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section values">
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-card">
+                    <h4>Direct communication</h4>
+                    <p>You’ll always know where things stand. No long status reports or vague timelines.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">⚡</div>
-                    <h3>Web Applications</h3>
-                    <p>Interactive web apps with clean architecture, efficient performance, and excellent user experience.</p>
+                <div class="value-card">
+                    <h4>Craft over volume</h4>
+                    <p>I take on fewer projects so each one can receive proper attention and care.</p>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">📱</div>
-                    <h3>Responsive Design</h3>
-                    <p>Mobile-first designs that look and work beautifully on every device and screen size.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">🔧</div>
-                    <h3>Maintenance & Support</h3>
-                    <p>Ongoing updates, performance optimization, and reliable technical support for your digital assets.</p>
+                <div class="value-card">
+                    <h4>Long-term thinking</h4>
+                    <p>Code that is easy to update later is more valuable than something that only works on launch day.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-intro">Ready to start your next project? Let's talk.</p>
-            <div class="contact-info">
-                <a href="https://techmatter.co/" target="_blank" rel="noopener" class="contact-link">🌐 techmatter.co</a>
-                <a href="mailto:seo@techmatterglobal.com" class="contact-link">✉️ seo@techmatterglobal.com</a>
-                <p class="location">📍 California, USA</p>
+    <section class="section contact" id="contact">
+        <div class="container contact-inner">
+            <p class="eyebrow">Next step</p>
+            <h2>Have a project in mind?</h2>
+            <p class="contact-text">Whether it’s a new website, an existing product that needs refining, or something still taking shape — I’m happy to hear about it.</p>
+            
+            <div class="contact-actions">
+                <a href="mailto:seo@techmatterglobal.com" class="btn btn-dark">Send an email</a>
+                <a href="https://techmatter.co/" target="_blank" rel="noopener" class="btn btn-ghost">Visit techmatter.co</a>
             </div>
+
+            <p class="contact-note">Usually reply within one business day.</p>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; <span id="year"></span> TechMatter. All rights reserved.</p>
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span class="logo">TechMatter</span>
+                <p>Building considered digital work from California.</p>
+            </div>
+            <div class="footer-right">
+                <a href="mailto:seo@techmatterglobal.com">seo@techmatterglobal.com</a>
+                <p class="copyright">© <span id="year"></span> TechMatter</p>
+            </div>
         </div>
     </footer>
 
